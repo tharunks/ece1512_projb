@@ -1,0 +1,29 @@
+[
+  {
+    "codebook_size": 32,
+    "checkpoint": "/Users/tha00722/local/projb/ECE1512_Student_Project/dnn_compression_notebook/runs/codebook_32_20261209_024325_166501/best.pt",
+    "mse": 0.001486833265516907,
+    "psnr": 29.720213890075684,
+    "ssim": 0.8727840036153793,
+    "estimated_bpp": 1.1915079355239868,
+    "loss": 0.0016059840590693056
+  },
+  {
+    "codebook_size": 64,
+    "checkpoint": "/Users/tha00722/local/projb/ECE1512_Student_Project/dnn_compression_notebook/runs/codebook_64_20261209_024508_211314/best.pt",
+    "mse": 0.0012178925680927932,
+    "psnr": 30.72110080718994,
+    "ssim": 0.8858277201652527,
+    "estimated_bpp": 1.4399655163288116,
+    "loss": 0.0013618891197256745
+  },
+  {
+    "codebook_size": 128,
+    "checkpoint": "/Users/tha00722/local/projb/ECE1512_Student_Project/dnn_compression_notebook/runs/codebook_128_20261209_024650_044139/best.pt",
+    "mse": 0.0010943155648419634,
+    "psnr": 31.165586471557617,
+    "ssim": 0.8942590653896332,
+    "estimated_bpp": 1.693335860967636,
+    "loss": 0.001263649150938727
+  }
+]

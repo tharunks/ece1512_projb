@@ -1,0 +1,66 @@
+{
+  "\u03bb=0": {
+    "estimated_bpp": 2.0,
+    "psnr": 31.603150367736816,
+    "ssim": 0.8996240645647049,
+    "used_codewords": 237,
+    "codebook_size": 256,
+    "index_entropy_bits": 6.941188650430183
+  },
+  "\u03bb=0.001": {
+    "estimated_bpp": 1.9223998188972473,
+    "psnr": 31.59427785873413,
+    "ssim": 0.8984373062849045,
+    "used_codewords": 224,
+    "codebook_size": 256,
+    "index_entropy_bits": 6.582854899151537
+  },
+  "\u03bb=0.01": {
+    "estimated_bpp": 1.8491387963294983,
+    "psnr": 30.63357448577881,
+    "ssim": 0.8877680599689484,
+    "used_codewords": 156,
+    "codebook_size": 256,
+    "index_entropy_bits": 4.857069388507287
+  },
+  "\u03bb=1e-4 (base)": {
+    "estimated_bpp": 1.945491462945938,
+    "psnr": 31.662543296813965,
+    "ssim": 0.9004362970590591,
+    "used_codewords": 234,
+    "codebook_size": 256,
+    "index_entropy_bits": 6.954660520725843
+  },
+  "K=32": {
+    "estimated_bpp": 1.1915079355239868,
+    "psnr": 29.720213890075684,
+    "ssim": 0.8727840036153793,
+    "used_codewords": 32,
+    "codebook_size": 32,
+    "index_entropy_bits": 4.270914114664816
+  },
+  "K=64": {
+    "estimated_bpp": 1.4399655163288116,
+    "psnr": 30.72110080718994,
+    "ssim": 0.8858277201652527,
+    "used_codewords": 63,
+    "codebook_size": 64,
+    "index_entropy_bits": 5.165959931660272
+  },
+  "K=128": {
+    "estimated_bpp": 1.693335860967636,
+    "psnr": 31.165586471557617,
+    "ssim": 0.8942590653896332,
+    "used_codewords": 121,
+    "codebook_size": 128,
+    "index_entropy_bits": 6.071374222790993
+  },
+  "K=256 (base)": {
+    "estimated_bpp": 1.945491462945938,
+    "psnr": 31.662543296813965,
+    "ssim": 0.9004362970590591,
+    "used_codewords": 234,
+    "codebook_size": 256,
+    "index_entropy_bits": 6.954660520725843
+  }
+}

@@ -1,0 +1,29 @@
+[
+  {
+    "rate_weight": 0.0,
+    "checkpoint": "/Users/tha00722/local/projb/ECE1512_Student_Project/dnn_compression_notebook/runs/sweep_0.0_20261209_023718_494941/best.pt",
+    "mse": 0.0009515495039522648,
+    "psnr": 31.603150367736816,
+    "ssim": 0.8996240645647049,
+    "estimated_bpp": 2.0,
+    "loss": 0.0009515495039522648
+  },
+  {
+    "rate_weight": 0.001,
+    "checkpoint": "/Users/tha00722/local/projb/ECE1512_Student_Project/dnn_compression_notebook/runs/sweep_0.001_20261209_023911_987029/best.pt",
+    "mse": 0.0009535734134260565,
+    "psnr": 31.59427785873413,
+    "ssim": 0.8984373062849045,
+    "estimated_bpp": 1.9223998188972473,
+    "loss": 0.002875973232323304
+  },
+  {
+    "rate_weight": 0.01,
+    "checkpoint": "/Users/tha00722/local/projb/ECE1512_Student_Project/dnn_compression_notebook/runs/sweep_0.01_20261209_024112_195725/best.pt",
+    "mse": 0.0011343856458552182,
+    "psnr": 30.63357448577881,
+    "ssim": 0.8877680599689484,
+    "estimated_bpp": 1.8491387963294983,
+    "loss": 0.0196257736091502
+  }
+]
